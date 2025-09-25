@@ -96,6 +96,35 @@ Notes:
 * `reports/` with automated metrics and run summaries (Markdown or HTML).
 * CI that runs unit tests, lint, type checks, and a short headless simulation to verify acceptance thresholds.
 
+## 📅 Project Timeline (Gantt Chart)
+
+```mermaid
+gantt
+    title Python Drone Tracking System - Project Timeline
+    dateFormat  YYYY-MM-DD
+    axisFormat  %b %d
+
+    section Setup
+    Project Setup (M1)       :a1, 2025-09-22, 7d
+
+    section Core Models
+    Dynamics Models (M2)     :a2, after a1, 7d
+    Sensor Models (M3)       :a3, after a2, 7d
+
+    section Tracking
+    Tracker Prototype (M4)   :a4, after a3, 7d
+    Multi-Target Extension (M5) :a5, after a4, 14d
+    Prediction Module (M6)   :a6, after a5, 7d
+
+    section Tools
+    Visualization Tools (M7) :a7, after a6, 7d
+    Performance Evaluation (M8) :a8, after a7, 7d
+
+    section Finalization
+    CI & Documentation (M9)  :a9, after a8, 7d
+    Final Demo & Release (M10):a10, after a9, 14d
+
+
 ## Evaluation scenarios (initial set)
 
 1. **P0\_cv\_clean**: 1 target, CV, single sensor, no clutter, 10 Hz, 120 s.
