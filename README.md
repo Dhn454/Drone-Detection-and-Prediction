@@ -98,8 +98,7 @@ Notes:
 
 ## 📅 Project Timeline (Gantt Chart)
 
-```mermaid
-gantt
+```mermaid gantt
     title Python Drone Tracking System - Project Timeline
     dateFormat  YYYY-MM-DD
     axisFormat  %b %d
